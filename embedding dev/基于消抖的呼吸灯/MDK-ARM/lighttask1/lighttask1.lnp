@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"lighttask1\startup_stm32f103xb.o"
+"lighttask1\main.o"
+"lighttask1\gpio.o"
+"lighttask1\stm32f1xx_it.o"
+"lighttask1\stm32f1xx_hal_msp.o"
+"lighttask1\stm32f1xx_hal_gpio_ex.o"
+"lighttask1\stm32f1xx_hal_tim.o"
+"lighttask1\stm32f1xx_hal_tim_ex.o"
+"lighttask1\stm32f1xx_hal.o"
+"lighttask1\stm32f1xx_hal_rcc.o"
+"lighttask1\stm32f1xx_hal_rcc_ex.o"
+"lighttask1\stm32f1xx_hal_gpio.o"
+"lighttask1\stm32f1xx_hal_dma.o"
+"lighttask1\stm32f1xx_hal_cortex.o"
+"lighttask1\stm32f1xx_hal_pwr.o"
+"lighttask1\stm32f1xx_hal_flash.o"
+"lighttask1\stm32f1xx_hal_flash_ex.o"
+"lighttask1\stm32f1xx_hal_exti.o"
+"lighttask1\system_stm32f1xx.o"
+--strict --scatter "lighttask1\lighttask1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "lighttask1.map" -o lighttask1\lighttask1.axf
